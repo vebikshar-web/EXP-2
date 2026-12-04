@@ -1,4 +1,4 @@
-<img width="1536" height="689" alt="image" src="https://github.com/user-attachments/assets/e67c79bf-df52-4067-81e6-79c6d430e483" />## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
+## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
 | **Name:** |Vebiksha R| **Reg. No.:** |26017106|
 |---|---|---|---|
@@ -55,8 +55,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
 ## CIRCUIT DIAGRAM
-<img width="1536" height="689" alt="vlap circuit" src="https://github.com/user-attachments/assets/9d462424-5466-48dc-8c26-edc0f3778899" />
-<img width="1376" height="659" alt="vlab circuit 02" src="https://github.com/user-attachments/assets/dd92a7ff-163e-4f4b-aa5e-298459c37fff" />
+<img width="1599" height="899" alt="open circuit" src="https://github.com/user-attachments/assets/64eb1426-8487-4838-be28-2300a1cbcaf5" />
+<img width="1280" height="720" alt="load circuit" src="https://github.com/user-attachments/assets/82844f76-e626-49de-82a0-4b2d2a4cb93d" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
